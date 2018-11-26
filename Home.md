@@ -6,7 +6,7 @@ Transparent WiFi (TCP) to all three UART Bridge, supports both AP and STATION Wi
 It must be installed in the arduino IDE.
 https://github.com/espressif/arduino-esp32
 
-Ho to intall the library can be found via google, for windows this might be the result:
+How to intall the library can be found via google, for windows this might be the result:
 https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
 
 It is recomend to start your project with a Node32s or compatible evaluation board.

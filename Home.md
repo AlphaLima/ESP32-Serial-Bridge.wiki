@@ -43,6 +43,7 @@ NOTE: The PIN assignment has changed and may not look straigt forward (other PIN
 
 I recomend to start your project with a Node32s or compatible evaluation board. For a TTL to RS232 level conversion search google for "TTL RS3232 Converter"
 
+![](https://tech.scargill.net/wp-content/uploads/2017/05/ESP326.jpg)
 https://tech.scargill.net/wp-content/uploads/2017/05/ESP326.jpg
 
 A discussion incl. the similar ESP8266 projekt can be found here:

@@ -2,7 +2,13 @@ Welcome to the ESP32-Serial-Bridge wiki!
 
 
 ESP32-Serial-Bridge
-Transparent WiFi (TCP) to all three UART Bridge, supports both AP and STATION WiFi modes. The .ino file is the code for the ESP32 while the header file .h contains all settings for the project. both files must be placed in the same project folder. Use Arduino IDE for ESP32 to compile and upload it to the ESP32. 
+Transparent WiFi (TCP) to all three UART Bridge, supports both AP and STATION WiFi modes. The .ino file is the code for the ESP32 while the header file .h contains all settings for the project. both files must be placed in the same project folder. Use Arduino IDE for ESP32 to compile and upload it to the ESP32. The project also needs the Library "arduino-esp32" 
+It must be installed in the arduino IDE.
+https://github.com/espressif/arduino-esp32
+
+Ho to intall the library can be found via google, for windows this might be the result:
+https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
+
 
 I made this project in order to connect Flight equipment devices devices like (Radio, Vario FLARM), to a Flight Computer (Kobo, Smartphones etc.), but it is not limited to that. You can use it wherever you want, but on your own risk. Read license file for more details.
 
@@ -17,11 +23,7 @@ Accesspoint with the following parameter:
 * 192.168.4.1:8882 <-> COM2
 
 
-Used Libraries: (must be installed in the arduino IDE):
 
-https://github.com/espressif/arduino-esp32
-
-===============================================================
 
 In some cases the memorylayout is to small for this scetch. If you face this problem you can either disable Bluetooth by removing #define BLUETOOTH in config.h or change the partition size as described here: https://desire.giesecke.tk/index.php/2018/04/20/change-partition-size-arduino-ide/
 

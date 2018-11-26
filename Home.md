@@ -8,13 +8,13 @@ I made this project in order to connect Flight equipment devices devices like (R
 
 After a successful compilation and upload to the ESP32 Module you get a new
 Accesspoint with the following parameter:
-IPAdress: 192.168.4.1
-AP SSID: LK8000
-AP Password: Flightcomputer
-Used Ports:
-192.168.4.1:8880 <-> COM0
-192.168.4.1:8881 <-> COM1
-192.168.4.1:8882 <-> COM2
+* IPAdress: 192.168.4.1
+* AP SSID: LK8000
+* AP Password: Flightcomputer
+* Used Ports:
+* 192.168.4.1:8880 <-> COM0
+* 192.168.4.1:8881 <-> COM1
+* 192.168.4.1:8882 <-> COM2
 
 
 Used Libraries: (must be installed in the arduino IDE):

@@ -29,8 +29,9 @@ https://www.youtube.com/watch?v=K2Hia06IMtk
 
 https://www.youtube.com/watch?v=GoSxlQvuAhg
 
-Hardware
-here is the wiring diagram recomendation: https://raw.githubusercontent.com/AlphaLima/ESP32-Serial-Bridge/master/ESP32-SerialBridge.jpg
+Hardware:
+![](here is the wiring diagram recomendation: https://raw.githubusercontent.com/AlphaLima/ESP32-Serial-Bridge/master/ESP32-SerialBridge.jpg)
+
 Pinning
 * COM0 Rx <-> GPIO21
 * COM0 Tx <-> GPIO01

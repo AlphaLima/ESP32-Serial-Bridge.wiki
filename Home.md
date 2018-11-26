@@ -9,6 +9,7 @@ https://github.com/espressif/arduino-esp32
 Ho to intall the library can be found via google, for windows this might be the result:
 https://randomnerdtutorials.com/installing-the-esp32-board-in-arduino-ide-windows-instructions/
 
+It is recomend to start your project with a Node32s or compatible evaluation board.
 
 I made this project in order to connect Flight equipment devices devices like (Radio, Vario FLARM), to a Flight Computer (Kobo, Smartphones etc.), but it is not limited to that. You can use it wherever you want, but on your own risk. Read license file for more details.
 

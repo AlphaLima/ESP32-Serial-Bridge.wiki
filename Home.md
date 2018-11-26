@@ -33,6 +33,8 @@ Hardware:
 here is the wiring diagram recomendation:
 ![](https://raw.githubusercontent.com/AlphaLima/ESP32-Serial-Bridge/master/ESP32-SerialBridge.jpg)
 
+https://raw.githubusercontent.com/AlphaLima/ESP32-Serial-Bridge/master/ESP32-SerialBridge.jpg
+
 
 Pinning
 * COM0 Rx <-> GPIO21

@@ -2,7 +2,7 @@ Welcome to the ESP32-Serial-Bridge wiki!
 
 
 ESP32-Serial-Bridge
-Transparent WiFi (TCP) to all three UART Bridge, supports both AP and STATION WiFi modes. The .ino file is the code for the ESP32 while the header file .h contains all settings for the project. both files must be placed in the same project folder. Use Arduino IDE for ESP32 to compile and upload it to the ESP32. The project also needs the Library "arduino-esp32" 
+Transparent WiFi (TCP) to all three UART Bridge, supports both AP and STATION WiFi modes. The .ino file is the code for the ESP32 while the header file .h contains all settings for the project. Both files must be placed in the same project folder. Use Arduino IDE for ESP32 to compile and upload it to the ESP32. The project also needs the Library "arduino-esp32" 
 It must be installed in the arduino IDE.
 https://github.com/espressif/arduino-esp32
 
@@ -58,6 +58,10 @@ I recomend to start your project with a Node32s or compatible evaluation board. 
 ![](https://tech.scargill.net/wp-content/uploads/2017/05/ESP326.jpg)
 https://tech.scargill.net/wp-content/uploads/2017/05/ESP326.jpg
 
+Here is an example of an integrated PCB:
+![](http://www.soaringwear.com/uploadz/02/images/106-side_small.jpg)
+
+![](http://www.soaringwear.com/uploadz/02/images/03f-top_small.jpg)
 A discussion incl. the similar ESP8266 projekt can be found here:
 
 http://www.postfrontal.com/forum/topic.asp?TOPIC_ID=8467

@@ -58,10 +58,11 @@ I recomend to start your project with a Node32s or compatible evaluation board. 
 ![](https://tech.scargill.net/wp-content/uploads/2017/05/ESP326.jpg)
 https://tech.scargill.net/wp-content/uploads/2017/05/ESP326.jpg
 
-Here is an example of an integrated PCB:
+Here is an example of an integrated PCB with FLARM compatible RJ45 connectors:
 ![](http://www.soaringwear.com/uploadz/02/images/106-side_small.jpg)
 
 ![](http://www.soaringwear.com/uploadz/02/images/03f-top_small.jpg)
+
 A discussion incl. the similar ESP8266 projekt can be found here:
 
 http://www.postfrontal.com/forum/topic.asp?TOPIC_ID=8467

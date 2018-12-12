@@ -42,7 +42,9 @@ here is the wiring diagram recomendation:
 
 https://raw.githubusercontent.com/AlphaLima/ESP32-Serial-Bridge/master/ESP32-SerialBridge.jpg
 
-
+Please note that the Mini RS3232 boards have two Rx/Tx drivers. One on the front one on the back side. 
+So you need only two of the board for the thre ports.
+ 
 Pinning
 * COM0 Rx <-> GPIO21
 * COM0 Tx <-> GPIO01
